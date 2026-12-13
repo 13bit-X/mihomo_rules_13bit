@@ -1,6 +1,6 @@
 payload:
   # 直连列表
-  # 规则数量：35 条
+  # 规则数量：36 条
   # - DOMAIN-SUFFIX,google.com
   # - DOMAIN-KEYWORD,google
   # - DOMAIN,ad.com
@@ -47,3 +47,4 @@ payload:
   - DOMAIN,efarm-zero.981001.xyz # 易刷备用服务器
   - DOMAIN-SUFFIX,npmjs.com # npm 官网及文档
   - DOMAIN-SUFFIX,npmjs.org # npm 软件包仓库（含 MCP 工具依赖下载）
+  - DOMAIN,api.open-meteo.com # Open-Meteo 天气预报 API
