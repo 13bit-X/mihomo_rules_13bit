@@ -1,6 +1,6 @@
 payload:
   # 直连列表
-  # 规则数量：37 条
+  # 规则数量：71 条
   # - DOMAIN-SUFFIX,google.com
   # - DOMAIN-KEYWORD,google
   # - DOMAIN,ad.com
@@ -49,3 +49,38 @@ payload:
   - DOMAIN-SUFFIX,npmjs.org # npm 软件包仓库（含 MCP 工具依赖下载）
   - DOMAIN,api.open-meteo.com # Open-Meteo 天气预报 API
   - DOMAIN-SUFFIX,cloudflare.com # Cloudflare 根域名及所有子域名
+  # Cloudflare 自营服务（按官方文档，排除第三方托管后缀）
+  - DOMAIN-SUFFIX,cloudflareclient.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflare-gateway.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflareaccess.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflareportal.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflareok.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflarecp.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflarebrowser.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,edge.browser.run # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,content.browser.run # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflarestatus.com # Cloudflare One、WARP、状态与浏览器隔离
+  - DOMAIN-SUFFIX,cloudflare-dns.com # 公共 DNS
+  - DOMAIN,one.one.one.one # DNS 缓存工具
+  - DOMAIN-SUFFIX,foundationdns.com # 权威 DNS
+  - DOMAIN-SUFFIX,foundationdns.net # 权威 DNS
+  - DOMAIN-SUFFIX,foundationdns.org # 权威 DNS
+  - DOMAIN-SUFFIX,argotunnel.com # Tunnel 连接端点
+  - DOMAIN,challenges.cloudflare-cn.com # 中国区 Turnstile
+  - DOMAIN-SUFFIX,cloudflareinsights.com # 网页统计
+  - DOMAIN-SUFFIX,cloudflare-email.com # 邮件发送基础设施
+  - DOMAIN-SUFFIX,cloudflare-email.net # 邮件发送基础设施
+  - DOMAIN-SUFFIX,cloudflare-email.org # 邮件发送基础设施
+  - DOMAIN,ca.cfdata.org # 证书吊销列表
+  - DOMAIN,pq.cloudflareresearch.com # 研究与测试
+  - DOMAIN-SUFFIX,isbgpsafeyet.com # BGP 安全检测
+  - DOMAIN,cloudflare-quic.com # QUIC 测试
+  - DOMAIN-SUFFIX,cloudflare.tv # Cloudflare TV
+  - DOMAIN,portal.cloudflarepartners.com # 合作伙伴门户
+  - DOMAIN,domaincontact.cloudflareregistrar.com # 域名联系服务
+  - DOMAIN,developerdocsgifs.cloudflaretraining.com # 培训资源
+  - DOMAIN,cfl.re # 官方短链接
+  - DOMAIN,build.cloudflare.dev # 官方演示
+  - DOMAIN,artifacts.cloudflare.app # Artifacts 演示
+  - DOMAIN,privacypass-demo.cloudflare.app # Privacy Pass 演示
+  - DOMAIN,crawlers-api.ai-audit.cfdata.org # AI 抓取计费 API
